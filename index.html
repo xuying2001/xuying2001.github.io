@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#d5ecff">
+  <meta name="description" content="徐颖，平面设计师。打开文件夹查看简介，或进入工作室预览作品。">
+  <title>徐颖的设计工作台 · 个人作品集</title>
+  <link rel="icon" href="assets/xy.svg">
+  <link rel="stylesheet" href="workbench.css">
+  <script>document.documentElement.classList.add('starting')</script>
+</head>
+<body>
+  <svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="down" viewBox="0 0 24 24"><path d="M12 3.8v16M5 13l7 7 7-7"/></symbol>
+    <symbol id="close" viewBox="0 0 24 24"><path d="M6 6l12 12M6 18 18 6"/></symbol>
+    <symbol id="playback" viewBox="0 0 24 24"><path d="M3 4v5h5M3.3 8.6a9 9 0 1 1 .6 8.4"/><path d="M10 8.5v7l5.5-3.5Z" fill="currentColor" stroke-width="1"/></symbol>
+    <symbol id="fullscreen" viewBox="0 0 24 24"><path d="M4 9V4h5m6 0h5v5m0 6v5h-5m-6 0H4v-5"/></symbol>
+    <symbol id="restore" viewBox="0 0 24 24"><path d="M9 4v5H4m16 0h-5V4m0 16v-5h5M4 15h5v5"/></symbol>
+    <symbol id="asterisk" viewBox="0 0 40 40"><path d="M20 0v40M0 20h40M5.858 5.858l28.284 28.284M34.142 5.858 5.858 34.142" stroke="currentColor" stroke-width="7" stroke-linecap="butt"/></symbol>
+    <symbol id="mouse" viewBox="0 0 24 24"><rect x="5.3" y="2" width="13.4" height="20" rx="6.7"/><path d="M12 6.7v3.8"/></symbol>
+  </svg>
+  <a class="skip-main" href="#work">直接查看作品</a>
+  <main id="stage">
+    <div id="camera">
+      <img class="studio" src="assets/studio.webp" alt="" width="1672" height="941" draggable="false">
+      <div id="screen">
+        <section id="desktop" aria-label="徐颖的设计工作台">
+          <img class="wallpaper" src="assets/daylight.webp" width="1672" height="941" alt="" fetchpriority="high" draggable="false">
+          <div class="dots"></div>
+          <header class="menubar">
+            <div class="identity">
+              <img src="assets/xy.svg" width="48" height="32" alt="XY">
+              <i class="rule"></i><span>设计工作台</span>
+            </div>
+            <div class="system">
+              <time id="calendar"></time><time id="clock"></time>
+              <i class="rule"></i>
+              <button id="expand" class="icon-button" aria-label="进入全屏" title="进入全屏">
+                <svg class="icon" aria-hidden="true"><use href="#fullscreen"/></svg>
+              </button>
+            </div>
+          </header>
+
+          <div class="layout">
+            <div id="masthead">
+              <h1 class="place" id="name"><img src="assets/name.svg" alt="徐颖" width="400" height="200" draggable="false"></h1>
+              <div id="frame" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+              <div id="hello" class="place">
+                <span class="hello-tag"><svg aria-hidden="true" viewBox="0 0 28 28"><circle cx="14" cy="14" r="13"/><path d="M7.5 15q1.6 6 6.5 6t6.5-6M11 8.5v3M17 8.5v3" fill="none" stroke="#ffe05e" stroke-width="2.1" stroke-linecap="round"/></svg>你好，我是</span>
+              </div>
+              <div id="signature" class="place">
+                <img src="assets/signature.svg" width="220" height="124" alt="Xu Ying" draggable="false">
+              </div>
+            </div>
+            <p class="role place" id="role">平面设计师<svg aria-hidden="true"><use href="#asterisk"/></svg><span lang="en">Graphic Designer</span></p>
+            <div id="folders" aria-label="项目文件夹" role="group"></div>
+            <div class="place" id="visit">
+              <a class="primary" href="#work" id="view-work">查看作品<svg class="icon" aria-hidden="true"><use href="#down"/></svg></a>
+            </div>
+          </div>
+
+          <div class="bottom">
+            <a class="minor scroll-tip" href="#work"><svg class="icon" aria-hidden="true"><use href="#mouse"/></svg>滚动进入工作室</a>
+            <div id="dock" role="group" aria-label="桌面应用，暂未开放"></div>
+            <button type="button" class="minor" id="replay"><svg class="icon" aria-hidden="true"><use href="#playback"/></svg>重播开场</button>
+          </div>
+          <section id="card" role="dialog" aria-modal="false" aria-labelledby="card-title" hidden>
+            <button aria-label="关闭简介" id="dismiss" class="icon-button"><svg class="icon" aria-hidden="true"><use href="#close"/></svg></button>
+            <div class="card-heading"><h2 id="card-title"></h2><span id="status"></span></div>
+            <p id="description"></p>
+            <a href="#work" id="peek">查看预览<svg class="icon" aria-hidden="true"><use href="#down"/></svg></a>
+          </section>
+          <div id="building" hidden aria-hidden="true">
+            <i id="vertical"></i><i id="horizontal"></i>
+          </div>
+          <button type="button" id="skip" hidden>跳过 <svg viewBox="0 0 24 24" class="icon" aria-hidden="true"><path d="m6 5 9 7-9 7ZM19 5v14"/></svg></button>
+        </section>
+
+        <div id="previews" aria-hidden="true"></div>
+      </div>
+    </div>
+
+    <section id="work" inert aria-label="工作室作品预览">
+      <div class="project-panel">
+        <div class="panel-heading">
+          <h2 tabindex="-1">作品预览</h2><span id="page-count" aria-hidden="true"></span>
+        </div>
+        <div class="project-list" role="group" aria-label="选择项目"></div>
+        <div class="panel-foot"><span>占位项目</span><span class="pointer-help">悬停或点击换屏</span></div>
+        <p id="announce" class="sr" role="status" aria-live="polite"></p>
+      </div>
+      <a class="primary" href="#desktop" id="return"><svg class="icon" aria-hidden="true"><use href="#down"/></svg>回到桌面</a>
+    </section>
+    <div id="notice" role="status"></div>
+  </main>
+  <noscript>本地互动预览需要启用 JavaScript。</noscript>
+  <script src="projects.js"></script>
+  <script src="motion.js"></script>
+  <script src="workbench.js"></script>
+</body>
+</html>

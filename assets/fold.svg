@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="856" viewBox="0 0 1600 856">
+  <title>Fold — 三种配色的纸盒结构</title>
+  <defs>
+    <linearGradient id="studio" x1="0" x2=".83" y1="0" y2="1"><stop stop-color="#f8eeff"/><stop offset="1" stop-color="#ab9ae4"/></linearGradient>
+    <linearGradient id="side"><stop stop-color="#37315d" stop-opacity=".3"/><stop offset=".95" stop-color="#322949" stop-opacity=".15"/><stop offset="1" stop-color="#513637" stop-opacity=".33"/></linearGradient>
+    <linearGradient id="paper" x2=".75" y2="1"><stop stop-color="#fff" stop-opacity=".3"/><stop offset=".45" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#43315c" stop-opacity=".1"/></linearGradient>
+    <filter id="soft" x="-60%" y="-100%" width="240%" height="300%"><feGaussianBlur stdDeviation="30"/></filter>
+    <filter id="contact" x="-50%" y="-100%" width="240%" height="300%"><feGaussianBlur stdDeviation="6"/></filter>
+    <pattern id="bar" width="8" height="25" patternUnits="userSpaceOnUse"><path d="M1 0v25m3-25v25m2-25v25" stroke="#262233" stroke-width="1"/></pattern>
+    <g id="box">
+      <path d="M3 499 109 428l355-15 162 89-208 24z" fill="#554888" opacity=".56" filter="url(#soft)"/>
+      <path d="M0 504 279 512l102-59-303-3Z" fill="#2d2256" opacity=".6" filter="url(#contact)"/>
+      <g transform="translate(0 10) skewY(4)">
+        <path d="M0 0 96-65H370L274 0Z" fill="currentColor"/><path d="M0 0 96-65H370L274 0Z" fill="#fff" opacity=".35"/>
+        <path d="M12-6H271l79-55H95Z" stroke="#1b1732" stroke-opacity=".14" fill="none" stroke-width="1.5"/>
+        <path d="M135-32h88M163-24h25" stroke="#151531" stroke-width="2"/>
+        <path d="M0 0h274v490H0Z" fill="currentColor"/>
+        <path d="m274 0 96-65v490l-96 65Z" fill="currentColor"/>
+        <g fill="#221d35" font-family="Helvetica,Arial,sans-serif">
+          <text x="12" y="106" font-size="128" font-weight="700" letter-spacing="-11">Fold</text>
+          <text x="21" y="139" font-size="13" letter-spacing="2">PAPER OBJECT</text>
+          <text x="21" y="465" font-size="15" font-weight="600">03</text><text x="253" y="465" font-size="14" text-anchor="end">60 × 30 × 110</text>
+        </g>
+        <path d="M274 243 370 178V302L274 367Z"/>
+        <path d="M0 156 81 180C130 195 144 211 144 256 143 300 130 321 85 337L0 366Z"/>
+        <path d="M0 391C84 379 99 359 142 300Q209 207 274 243V367Q216 346 171 378T0 430Z"/>
+        <g transform="translate(274 0) skewY(-34)" fill="#221d35">
+          <path d="M12 42H82M12 49H69M12 56H77M12 63H82M12 70H82M12 77H67M12 95H82M12 102H73M12 109H60" stroke="#221d35" stroke-width="2"/>
+          <path d="M16 425H79V454H16Z" fill="url(#bar)"/><circle cx="23" cy="395" r="9" stroke="#221d35" stroke-width="2.5" fill="none"/>
+        </g>
+        <path d="M0 0h274v490H0Z" fill="url(#paper)"/><path d="m274 0 96-65v490l-96 65Z" fill="url(#side)"/>
+        <path d="M0 1h274v488" stroke="#fff" stroke-opacity=".6" stroke-width="2" fill="none"/>
+      </g>
+    </g>
+  </defs>
+  <rect width="1600" height="856" fill="url(#studio)"/>
+  <use href="#box" x="170" y="158" color="#e2ec88" fill="#6c50bd"/>
+  <use href="#box" x="613" y="219" color="#cab3ff" fill="#f2f4c2"/>
+  <use href="#box" x="1056" y="158" color="#f4efdc" fill="#f36732"/>
+</svg>

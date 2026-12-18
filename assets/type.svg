@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="856" viewBox="0 0 1600 856">
+  <title>Type — 字母实验海报</title>
+  <defs>
+    <pattern id="lines" width="9" height="12" patternUnits="userSpaceOnUse"><rect height="5" width="9" fill="#131313"/></pattern>
+    <path id="a" d="M40 710 299 90h164l255 620H540l-47-124H258l-45 124ZM301 463h148L374 250Z" fill-rule="evenodd"/>
+    <clipPath id="upper"><path d="M0 0h1600L0 710Z"/></clipPath>
+  </defs>
+  <rect width="1600" height="856" fill="#ff5524"/>
+  <g font-family="Arial,sans-serif" fill="#131313" font-weight="bold">
+    <path d="M57 69H1542M57 744H1542" stroke="#131313" stroke-width="4"/>
+    <text x="57" y="50" font-size="33">02</text>
+    <text x="490" y="50" font-size="33" letter-spacing="-1">Typographic Studies</text>
+    <text x="1542" y="50" font-size="33" text-anchor="end">A — a</text>
+    <g transform="translate(56 4) skewX(-5)">
+      <use href="#a" fill="url(#lines)"/>
+      <use href="#a" clip-path="url(#upper)"/>
+      <use href="#a" fill="none" stroke="#131313" stroke-width="4"/>
+    </g>
+    <text x="648" y="701" font-size="985" letter-spacing="-100" font-family="Times New Roman,serif" font-style="italic" fill="#fff3db">a</text>
+    <g stroke="#131313" stroke-width="1.8" fill="none">
+      <ellipse cx="903" cy="464" rx="311" ry="180" transform="rotate(-52 903 464)"/>
+      <circle cx="1285" cy="191" r="52" stroke-width="3"/><path d="M1285 142v98M1233 191h104"/>
+    </g>
+    <g transform="translate(1458 310)" stroke="#131313" stroke-width="22">
+      <path d="M0-82V82M-82 0h164M-58-58 58 58M-58 58 58-58"/>
+    </g>
+    <path d="M1303 465h237v241h-237z" fill="url(#lines)"/>
+    <text x="56" y="821" font-size="60" letter-spacing="-2">Type</text>
+    <text x="1544" y="821" font-size="58" text-anchor="end" letter-spacing="-3">Contrast in Scale</text>
+    <path d="M327 801h377m-23-23 23 23-23 23" stroke="#131313" stroke-width="6" fill="none"/>
+  </g>
+</svg>
